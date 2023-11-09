@@ -1,0 +1,2 @@
+Welcome to the Little-Alchemy wiki!
+Currently, this project is under development, but feel free to commit and contribute! It would be great for community feedback, especially, because as far as I am aware this is the ONLY C++ fully graphical close little alchemy clone (as in, I am planning on 600+ elements). I think that with community help, we can take this project far!
